@@ -1,10 +1,9 @@
-# Tiny Business Lab — 7-Day Business Idea Validator
+# Hadi — 7-Day Business Idea Validator
 
-Static GitHub Pages copy of the public Manus site:
-https://ideavalidato-6uqxczf9.manus.space/
+Static GitHub Pages site for Hadi's 7-Day Business Idea Validator.
 
-## Important note
-This repository contains the publicly served production build (HTML, CSS, and JavaScript), not the original Manus project source. The UI is preserved locally. Any feature that calls Manus platform APIs may require the original Manus deployment or a separate backend/proxy.
+## Project contents
+This repository contains the production build (HTML, CSS, and JavaScript), not the original application source. Form submissions use the configured `/api/trpc` endpoint, which must be available in the deployment environment.
 
 ## Run locally
 
